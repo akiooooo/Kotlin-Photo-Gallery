@@ -1,0 +1,5 @@
+<resources>
+    <integer name="column_count">2</integer>
+    <integer name="page_size">20</integer>
+    <integer name="thumbnail_width">600</integer>
+</resources>

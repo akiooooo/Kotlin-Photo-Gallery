@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Фотогалерея</string>
+    <string name="photo_number">Фото №%1$d</string>
+    <string name="load_error">Не удалось загрузить фотографии</string>
+    <string name="photo_error">Фото не загрузилось</string>
+    <string name="empty_list">Фотографий пока нет</string>
+    <string name="retry">Повторить</string>
+    <string name="channel_name">Выбранные фотографии</string>
+    <string name="api_base_url" translatable="false">https://picsum.photos</string>
+</resources>

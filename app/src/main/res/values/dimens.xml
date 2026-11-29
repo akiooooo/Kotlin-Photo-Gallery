@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="gallery_margin">12dp</dimen>
+    <dimen name="card_gap">8dp</dimen>
+    <dimen name="card_radius">8dp</dimen>
+    <dimen name="small_progress">24dp</dimen>
+</resources>
