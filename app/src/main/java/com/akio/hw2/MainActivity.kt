@@ -1,4 +1,4 @@
-package com.example.gallery
+package com.akio.hw2
 
 import android.Manifest
 import android.app.NotificationChannel
@@ -9,9 +9,10 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
-import androidx.compose.material3.MaterialTheme
+import com.akio.hw2.ui.theme.HW2Theme
 import androidx.compose.material3.Surface
 import androidx.core.app.NotificationCompat
 
@@ -24,9 +25,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         selectedNumber = savedInstanceState?.getInt("selectedNumber") ?: 0
         setContent {
-            MaterialTheme {
+            HW2Theme {
                 Surface {
                     GalleryScreen(gallery.state, gallery::loadPage, ::onPhotoClick)
                 }

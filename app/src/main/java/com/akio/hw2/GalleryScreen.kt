@@ -1,4 +1,4 @@
-package com.example.gallery
+package com.akio.hw2
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*

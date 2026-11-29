@@ -1,4 +1,4 @@
-package com.example.gallery
+package com.akio.hw2
 
 import android.app.Application
 import androidx.compose.runtime.getValue
